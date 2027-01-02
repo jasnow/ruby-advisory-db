@@ -30,6 +30,7 @@ rm -f gems/rails/CVE-2024-26143.yml gems/rails/GHSA-9822-6m93-xqf4.yml
 rm -f gems/loofah/GHSA-2j22-pr5w-6gq8.yml
 
 # Existing CVE-2017-16833 covers GHSA-662c-qr7c-c9f4.
+# 12/28/2026: Use gems/gemirro/CVE-2017-16833.yml instead of new GHSA-662c-qr7c-c9f4 advisory.
 rm -f gems/gemirro/GHSA-662c-qr7c-c9f4.yml
 
 # Use CVE over GHSA prefix.
@@ -386,6 +387,3 @@ rm -f \
 
 # 12/22/2026: GHSA-7657-w9xm-phj4: Duplicate of developer advisory.
 rm -f gems/faye-websocket/CVE-2026-150129.yml
-
-# 12/28/2026: Use gems/gemirro/CVE-2017-16833.yml instead of new GHSA-662c-qr7c-c9f4 advisory.
-rm -f gems/gemirro/GHSA-662c-qr7c-c9f4.yml
